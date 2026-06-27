@@ -1,0 +1,16 @@
+{
+  "name": "detalladoautos",
+  "version": "1.0.0",
+  "description": "Sistema de Citas",
+  "license": "ISC",
+  "author": "Martin Gonzalez",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "Algo Fallo Correctamente "
+  },
+  "devDependencies": {
+    "electron": "^42.5.0"
+  }
+}
